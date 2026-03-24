@@ -1,0 +1,45 @@
+IIT Kharagpur (IITKGP): www.iitkgp.ac.in
+
+IIT Bombay (IITB): www.iitb.ac.in
+
+IIT Kanpur (IITK): www.iitk.ac.in
+
+IIT Madras (IITM): www.iitm.ac.in
+
+IIT Delhi (IITD): home.iitd.ac.in
+
+IIT Guwahati (IITG): www.iitg.ac.in
+
+IIT Roorkee (IITR): www.iitr.ac.in
+
+IIT Jodhpur (IITJ): www.iitj.ac.in
+
+IIT Ropar (IITRPR): www.iitrpr.ac.in
+
+IIT Gandhinagar (IITGN): www.iitgn.ac.in
+
+IIT Hyderabad (IITH): www.iith.ac.in
+
+IIT Patna (IITP): www.iitp.ac.in
+
+IIT Bhubaneswar (IITBBS): www.iitbbs.ac.in
+
+IIT Mandi (IITMD): www.iitmandi.ac.in
+
+IIT Indore (IITI): www.iiti.ac.in
+
+IIT (BHU) Varanasi (IITBHU): www.iitbhu.ac.in
+
+IIT Palakkad (IITPKD): iitpkd.ac.in
+
+IIT Tirupati (IITT): www.iittp.ac.in
+
+IIT (ISM) Dhanbad (IITISM): www.iitism.ac.in
+
+IIT Bhilai (IITBH): www.iitbhilai.ac.in
+
+IIT Dharwad (IITDH): www.iitdh.ac.in
+
+IIT Jammu (IITJMU): www.iitjammu.ac.in
+
+IIT Goa (IITGOA): iitgoa.ac.in
